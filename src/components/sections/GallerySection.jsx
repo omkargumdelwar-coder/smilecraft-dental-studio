@@ -23,7 +23,7 @@ export function GallerySection({ sectionNumber = '05', showFilter = false, showA
           number={sectionNumber}
           eyebrow="The Studio Gallery"
           title="Inside"
-          emphasis="SmileCraft"
+          emphasis="Ainchwar Dental Clinic"
           lead="Architectural travertine, brushed champagne brass, and botanical forest accents shape a restorative clinical space."
           split
           className="mb-8 sm:mb-10"

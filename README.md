@@ -1,6 +1,6 @@
-# SmileCraft Dental Studio
+# Ainchwar Dental Clinic
 
-A luxury boutique dental studio web application built with **React**, **Vite**, **Tailwind CSS**, **Framer Motion**, **Lucide Icons**, and **React Router**.
+A luxury boutique dental clinic web application built with **React**, **Vite**, **Tailwind CSS**, **Framer Motion**, **Lucide Icons**, and **React Router**.
 
 ## Features
 

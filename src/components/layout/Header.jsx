@@ -73,7 +73,7 @@ export function Header() {
         }`}
       >
         <div className="mx-auto flex w-[min(1280px,92%)] items-center justify-between gap-4">
-          <Link to="/" aria-label="SmileCraft Dental Studio Home" className="shrink-0">
+          <Link to="/" aria-label="Ainchwar Dental Clinic Home" className="shrink-0">
             <BrandLogo tone={isScrolled ? 'dark' : 'light'} />
           </Link>
 

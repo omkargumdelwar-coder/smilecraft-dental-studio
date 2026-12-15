@@ -28,7 +28,7 @@ export function WhatsAppFloat() {
   }, [location.pathname]);
 
   const url = buildWhatsAppUrl(
-    'Hello SmileCraft Dental Studio, I would like to enquire about a private dental consultation.'
+    'Hello Ainchwar Dental Clinic, I would like to enquire about a private dental consultation.'
   );
 
   return (
@@ -42,7 +42,7 @@ export function WhatsAppFloat() {
           href={url}
           target="_blank"
           rel="noopener noreferrer"
-          aria-label="Contact SmileCraft Dental Studio on WhatsApp"
+          aria-label="Contact Ainchwar Dental Clinic on WhatsApp"
           title="WhatsApp Concierge"
           className="group fixed right-4 bottom-4 z-[150] inline-flex h-12 w-12 items-center justify-center rounded-full border border-gold bg-forest-deep text-ivory shadow-float transition-all duration-300 ease-luxury hover:-translate-y-1 hover:bg-gold hover:text-forest-deep sm:right-6 sm:bottom-6 sm:h-auto sm:w-auto sm:gap-2.5 sm:px-5 sm:py-3 sm:text-[0.82rem] sm:font-semibold sm:tracking-[0.06em]"
         >

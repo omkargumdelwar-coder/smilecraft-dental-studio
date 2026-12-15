@@ -1,9 +1,9 @@
 {
-  "name": "smilecraft-dental-studio",
+  "name": "ainchwar-dental-clinic",
   "private": true,
   "version": "1.0.0",
   "type": "module",
-  "description": "SmileCraft Dental Studio — Boutique cosmetic and restorative dentistry website built with React, Vite, Tailwind CSS, Lucide Icons, and Framer Motion.",
+  "description": "Ainchwar Dental Clinic — Boutique cosmetic and restorative dentistry website built with React, Vite, Tailwind CSS, Lucide Icons, and Framer Motion.",
   "scripts": {
     "dev": "vite",
     "build": "vite build",

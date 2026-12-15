@@ -31,7 +31,7 @@ export function SmileMatcher() {
               </div>
               <h2 className="font-serif text-[clamp(1.75rem,3vw,2.5rem)] font-medium leading-tight text-forest-rich">
                 What Brings You to{' '}
-                <em className="font-medium italic text-forest-soft">SmileCraft?</em>
+                <em className="font-medium italic text-forest-soft">Ainchwar Dental Clinic?</em>
               </h2>
               <p className="mt-2.5 text-[0.95rem] text-ink-muted">
                 Select your primary smile goal below to preview the recommended clinical pathway and

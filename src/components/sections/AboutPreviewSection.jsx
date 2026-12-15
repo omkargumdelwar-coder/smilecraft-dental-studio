@@ -14,7 +14,7 @@ export function AboutPreviewSection() {
             <figure className="relative overflow-hidden rounded-tl-[96px] rounded-tr-xl rounded-br-xl rounded-bl-xl border border-gold/40 shadow-editorial sm:rounded-tl-[140px]">
               <img
                 src={IMAGES.aboutLounge}
-                alt="SmileCraft Dental Studio private reception lounge with warm ivory plaster and green marble desk"
+                alt="Ainchwar Dental Clinic private reception lounge with warm ivory plaster and green marble desk"
                 width={864}
                 height={1152}
                 loading="lazy"
@@ -44,9 +44,9 @@ export function AboutPreviewSection() {
 
             <div
               aria-hidden="true"
-              className="absolute top-3 left-3 grid h-14 w-14 place-items-center rounded-full border border-gold bg-forest-rich font-serif text-sm tracking-[0.14em] text-gold-pale shadow-card sm:top-6 sm:-left-4 sm:h-[68px] sm:w-[68px] sm:text-base"
+              className="absolute top-3 left-3 grid h-14 w-14 place-items-center rounded-full border border-gold bg-forest-rich font-serif text-xs tracking-[0.12em] text-gold-pale shadow-card sm:top-6 sm:-left-4 sm:h-[68px] sm:w-[68px] sm:text-sm"
             >
-              <span>SC</span>
+              <span>ADC</span>
             </div>
           </Reveal>
 
@@ -64,7 +64,7 @@ export function AboutPreviewSection() {
             </h2>
 
             <p className="mt-5 font-serif text-[1.2rem] leading-[1.55] text-forest-rich">
-              At SmileCraft Dental Studio, every smile receives unhurried attention and measured
+              At Ainchwar Dental Clinic, every smile receives unhurried attention and measured
               clinical artistry.
             </p>
 

@@ -50,7 +50,7 @@ export function AboutPage() {
               <div className="overflow-hidden rounded-tl-[110px] rounded-tr-xl rounded-br-xl rounded-bl-xl border border-gold/40 shadow-editorial">
                 <img
                   src={IMAGES.aboutLounge}
-                  alt="SmileCraft reception lounge with marble desk and warm plaster finish"
+                  alt="Ainchwar Dental Clinic reception lounge with marble desk and warm plaster finish"
                   width={864}
                   height={1152}
                   loading="lazy"
@@ -71,7 +71,7 @@ export function AboutPage() {
                 Great dentistry should never feel rushed, opaque, or intimidating.
               </p>
               <p className="mt-4 text-[0.98rem] leading-[1.8] text-ink-muted">
-                Every architectural detail inside SmileCraft Dental Studio — from natural sunlit
+                Every architectural detail inside Ainchwar Dental Clinic — from natural sunlit
                 suites and olive velvet consultation seating to whisper-quiet electric handpieces —
                 was chosen to calm the nervous system before your doctor even enters the room.
               </p>

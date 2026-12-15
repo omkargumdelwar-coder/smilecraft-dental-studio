@@ -72,7 +72,7 @@ export function ContactPage() {
   };
 
   const whatsappDirect = buildWhatsAppUrl(
-    'Hello SmileCraft Dental Studio, I have an enquiry and would like to speak with the concierge desk.'
+    'Hello Ainchwar Dental Clinic, I have an enquiry and would like to speak with the concierge desk.'
   );
 
   return (
@@ -364,7 +364,7 @@ export function ContactPage() {
                     <div className="mt-5 flex flex-wrap gap-3">
                       <a
                         href={buildWhatsAppUrl(
-                          `Hello SmileCraft Concierge,\nTopic: ${inquiry.topic}\nName: ${inquiry.name}\nEmail: ${inquiry.email}\n\n${inquiry.message}`
+                          `Hello Ainchwar Dental Clinic Concierge,\nTopic: ${inquiry.topic}\nName: ${inquiry.name}\nEmail: ${inquiry.email}\n\n${inquiry.message}`
                         )}
                         target="_blank"
                         rel="noopener noreferrer"
@@ -410,7 +410,7 @@ export function ContactPage() {
 
               <div className="my-6 h-[290px] overflow-hidden rounded-xl border border-gold/40 bg-forest-rich sm:h-[340px]">
                 <iframe
-                  title="SmileCraft Dental Studio Interactive Directions Map"
+                  title="Ainchwar Dental Clinic Interactive Directions Map"
                   src={CLINIC_CONFIG.mapEmbedUrl}
                   loading="lazy"
                   referrerPolicy="no-referrer-when-downgrade"

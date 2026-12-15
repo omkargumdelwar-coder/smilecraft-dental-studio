@@ -9,7 +9,7 @@ export function Footer() {
   const { showToast } = useStudio();
 
   const defaultWaUrl = buildWhatsAppUrl(
-    'Hello SmileCraft Dental Studio, I would like to enquire about a private dental consultation.'
+    'Hello Ainchwar Dental Clinic, I would like to enquire about a private dental consultation.'
   );
 
   const handleCopy = async (text, label) => {
@@ -31,7 +31,7 @@ export function Footer() {
         <div className="grid grid-cols-1 gap-10 border-b border-ivory/15 pb-12 sm:grid-cols-2 lg:grid-cols-[1.2fr_0.75fr_1fr_1.25fr]">
           {/* Brand Column */}
           <div>
-            <Link to="/" aria-label="SmileCraft Dental Studio Home" className="inline-block">
+            <Link to="/" aria-label="Ainchwar Dental Clinic Home" className="inline-block">
               <BrandLogo tone="light" />
             </Link>
             <p className="mt-4 mb-6 max-w-[300px] text-[0.92rem] leading-[1.75] text-ivory/75">
@@ -42,7 +42,7 @@ export function Footer() {
                 href={CLINIC_CONFIG.social.instagram}
                 target="_blank"
                 rel="noopener noreferrer"
-                aria-label="SmileCraft Instagram"
+                aria-label="Ainchwar Dental Clinic Instagram"
                 className="grid h-10 w-10 place-items-center rounded-full border border-ivory/25 text-ivory transition-all duration-300 hover:-translate-y-0.5 hover:border-gold hover:bg-gold hover:text-forest-deep"
               >
                 <Instagram className="h-4 w-4" aria-hidden="true" />
@@ -51,7 +51,7 @@ export function Footer() {
                 href={CLINIC_CONFIG.social.facebook}
                 target="_blank"
                 rel="noopener noreferrer"
-                aria-label="SmileCraft Facebook"
+                aria-label="Ainchwar Dental Clinic Facebook"
                 className="grid h-10 w-10 place-items-center rounded-full border border-ivory/25 text-ivory transition-all duration-300 hover:-translate-y-0.5 hover:border-gold hover:bg-gold hover:text-forest-deep"
               >
                 <Facebook className="h-4 w-4" aria-hidden="true" />
@@ -60,14 +60,14 @@ export function Footer() {
                 href={defaultWaUrl}
                 target="_blank"
                 rel="noopener noreferrer"
-                aria-label="Message SmileCraft on WhatsApp"
+                aria-label="Message Ainchwar Dental Clinic on WhatsApp"
                 className="grid h-10 w-10 place-items-center rounded-full border border-ivory/25 text-ivory transition-all duration-300 hover:-translate-y-0.5 hover:border-gold hover:bg-gold hover:text-forest-deep"
               >
                 <MessageCircle className="h-4 w-4" aria-hidden="true" />
               </a>
               <a
                 href={`mailto:${CLINIC_CONFIG.email}`}
-                aria-label="Email SmileCraft Dental Studio"
+                aria-label="Email Ainchwar Dental Clinic"
                 className="grid h-10 w-10 place-items-center rounded-full border border-ivory/25 text-ivory transition-all duration-300 hover:-translate-y-0.5 hover:border-gold hover:bg-gold hover:text-forest-deep"
               >
                 <Mail className="h-4 w-4" aria-hidden="true" />
@@ -185,7 +185,7 @@ export function Footer() {
             </h4>
             <div className="h-[190px] overflow-hidden rounded-lg border border-gold/40 bg-forest-rich">
               <iframe
-                title="SmileCraft Dental Studio Location Map — Civil Lines, Nagpur"
+                title="Ainchwar Dental Clinic Location Map — Civil Lines, Nagpur"
                 src={CLINIC_CONFIG.mapEmbedUrl}
                 loading="lazy"
                 referrerPolicy="no-referrer-when-downgrade"
@@ -205,7 +205,7 @@ export function Footer() {
         </div>
 
         <div className="flex flex-col items-center justify-between gap-4 pt-7 text-center text-[0.83rem] text-ivory/65 sm:flex-row sm:text-left">
-          <p>&copy; {new Date().getFullYear()} SmileCraft Dental Studio. All rights reserved.</p>
+          <p>&copy; {new Date().getFullYear()} Ainchwar Dental Clinic. All rights reserved.</p>
           <button
             type="button"
             onClick={scrollToTop}

@@ -21,7 +21,7 @@ export function HomePage() {
       {/* Full-Screen Editorial Hero */}
       <section
         id="home"
-        aria-label="Welcome to SmileCraft Dental Studio"
+        aria-label="Welcome to Ainchwar Dental Clinic"
         className="relative flex min-h-[100svh] flex-col justify-between overflow-hidden bg-forest-deep pt-24 text-ivory sm:pt-28"
       >
         <div className="absolute inset-0 z-0" aria-hidden="true">

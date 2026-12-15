@@ -1,4 +1,5 @@
 import React from 'react';
+import { CLINIC_CONFIG } from '../../data/clinicData';
 
 export function BrandLogo({ tone = 'light', compact = false }) {
   const textColor = tone === 'dark' ? 'text-forest-rich' : 'text-ivory';
@@ -30,10 +31,10 @@ export function BrandLogo({ tone = 'light', compact = false }) {
             compact ? 'text-[1.15rem]' : 'text-[1.22rem] sm:text-[1.38rem]'
           }`}
         >
-          SmileCraft
+          {CLINIC_CONFIG.brandName}
         </span>
         <span className="mt-[3px] text-[0.56rem] font-semibold uppercase tracking-[0.26em] opacity-80 sm:text-[0.62rem]">
-          Dental Studio
+          {CLINIC_CONFIG.brandSub}
         </span>
       </span>
     </span>

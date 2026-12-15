@@ -79,7 +79,7 @@ export function BookingSection({ id = 'appointment', sectionNumber = '07' }) {
   }, [bookingPreset]);
 
   const conciergeWaUrl = buildWhatsAppUrl(
-    'Hello SmileCraft Dental Studio, I would like to enquire about a private dental consultation.'
+    'Hello Ainchwar Dental Clinic, I would like to enquire about a private dental consultation.'
   );
 
   const validateField = (key, value) => {
@@ -145,10 +145,10 @@ export function BookingSection({ id = 'appointment', sectionNumber = '07' }) {
       const cleanPhone = formData.phone.trim();
       const cleanMessage = formData.message.trim();
       const readableDate = formatReadableDate(formData.date);
-      const refCode = `SC-${String(Date.now()).slice(-4)}`;
+      const refCode = `ADC-${String(Date.now()).slice(-4)}`;
 
       const whatsappBody = [
-        'Hello SmileCraft Dental Studio!',
+        'Hello Ainchwar Dental Clinic!',
         '',
         `Appointment Request (${refCode})`,
         `Name: ${cleanName}`,
@@ -362,7 +362,7 @@ export function BookingSection({ id = 'appointment', sectionNumber = '07' }) {
                         name="phone"
                         type="tel"
                         autoComplete="tel"
-                        placeholder="+91 98765 43210"
+                        placeholder="+91 8767031359"
                         value={formData.phone}
                         onChange={(e) => handleFieldChange('phone', e.target.value)}
                         aria-invalid={errors.phone ? 'true' : undefined}

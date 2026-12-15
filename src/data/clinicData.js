@@ -10,14 +10,14 @@ import doctorOrthodontistImg from '../../assets/images/doctor-orthodontist.jpg';
 import doctorSurgeonImg from '../../assets/images/doctor-surgeon.jpg';
 
 export const CLINIC_CONFIG = {
-  brandName: 'SmileCraft',
-  brandSub: 'Dental Studio',
+  brandName: 'Ainchwar',
+  brandSub: 'Dental Clinic',
   tagline:
     'Thoughtful cosmetic and restorative dental care crafted for healthy, enduringly confident smiles.',
-  whatsappNumber: '919876543210',
-  phoneDisplay: '+91 98765 43210',
-  phoneHref: 'tel:+919876543210',
-  email: 'concierge@smilecraftstudio.in',
+  whatsappNumber: '918767031359',
+  phoneDisplay: '+91 8767031359',
+  phoneHref: 'tel:+918767031359',
+  email: 'concierge@ainchwardentalclinic.in',
   addressShort: 'Suite 204, Heritage Palm Avenue · Civil Lines, Nagpur',
   addressFull: 'Suite 204, Heritage Palm Avenue, Civil Lines, Nagpur, Maharashtra 440001',
   hoursSummary: 'Mon – Sat · 10:00 AM – 8:00 PM',
@@ -392,7 +392,7 @@ export const DOCTORS = [
     languages: 'English · Hindi · Marathi',
     availability: 'Mon – Sat · 10:30 AM – 7:00 PM',
     image: IMAGES.doctorGeneral,
-    alt: 'Portrait of Dr. Arjun Deshmukh, Lead Cosmetic & General Dentist at SmileCraft Dental Studio',
+    alt: 'Portrait of Dr. Arjun Deshmukh, Lead Cosmetic & General Dentist at Ainchwar Dental Clinic',
     defaultService: 'Cosmetic Dentistry',
     philosophy:
       'True luxury in aesthetic dentistry lies in restraint — enhancing natural tooth proportions so subtly that others notice your confidence rather than dental work.',
@@ -412,7 +412,7 @@ export const DOCTORS = [
     languages: 'English · Hindi · Marathi',
     availability: 'Mon – Sat · 11:00 AM – 7:30 PM',
     image: IMAGES.doctorOrthodontist,
-    alt: 'Portrait of Dr. Ananya Kulkarni, Senior Orthodontist at SmileCraft Dental Studio',
+    alt: 'Portrait of Dr. Ananya Kulkarni, Senior Orthodontist at Ainchwar Dental Clinic',
     defaultService: 'Invisalign',
     philosophy:
       'Harmonious alignment does far more than straighten teeth — it supports balanced jaw joints, graceful facial profiles, and healthy gums for life.',
@@ -432,7 +432,7 @@ export const DOCTORS = [
     languages: 'English · Hindi · Telugu',
     availability: 'Tue – Sat · 10:00 AM – 6:30 PM',
     image: IMAGES.doctorSurgeon,
-    alt: 'Portrait of Dr. Vikramaditya Rao, Implantologist & Dental Surgeon at SmileCraft Dental Studio',
+    alt: 'Portrait of Dr. Vikramaditya Rao, Implantologist & Dental Surgeon at Ainchwar Dental Clinic',
     defaultService: 'Dental Implants',
     philosophy:
       'Gentle microsurgical discipline transforms feared procedures into quiet, predictable moments of healing and lasting structural strength.',
@@ -507,7 +507,7 @@ export const GALLERY_ITEMS = [
   {
     id: 'reception-lounge',
     src: IMAGES.aboutLounge,
-    alt: 'SmileCraft Dental Studio private reception lounge with warm ivory plaster and green marble desk',
+    alt: 'Ainchwar Dental Clinic private reception lounge with warm ivory plaster and green marble desk',
     caption: 'The Arrival & Concierge Lounge',
     category: 'Hospitality',
     wide: false
@@ -601,7 +601,7 @@ export const TECHNOLOGY_ITEMS = [
 
 export const STUDIO_FAQS = [
   {
-    q: 'What happens during my first consultation at SmileCraft?',
+    q: 'What happens during my first consultation at Ainchwar Dental Clinic?',
     a: 'Your 60-minute private visit begins in our hospitality lounge before moving to a private consultation suite. We discuss your smile goals, capture gentle digital photographs or scans if needed, and review clear visual options and fees before you decide on any next steps.'
   },
   {

@@ -43,7 +43,7 @@ export function DoctorsPage() {
             </h2>
             <p className="mt-4 text-[1rem] leading-[1.8] text-ink-muted">
               Complex smile transformations often touch alignment, gum symmetry, and porcelain
-              aesthetics together. At SmileCraft, our cosmetic lead, orthodontist, and surgical
+              aesthetics together. At Ainchwar Dental Clinic, our cosmetic lead, orthodontist, and surgical
               specialist review complex cases collaboratively so every step respects long-term tooth
               biology before aesthetics are finalized.
             </p>
