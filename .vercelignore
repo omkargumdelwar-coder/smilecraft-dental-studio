@@ -1,0 +1,9 @@
+node_modules
+dist
+.vercel
+.env
+.env.local
+*.log
+daikibo-telemetry-data.json.zip
+index.ipynb
+IT_Employees_Info.csv
